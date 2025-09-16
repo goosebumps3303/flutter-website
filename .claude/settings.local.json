@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib\\l10n/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website\\lib\\l10n/**)",
+      "Read(/C:\\dev\\Project\\app\\my_flutter_website/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

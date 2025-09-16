@@ -1,0 +1,18 @@
+{
+  "home": "홈",
+  "courses": "강의",
+  "blog": "블로그",
+  "aboutMe": "자기소개",
+  "myName": "Goosebumps3303",
+  "mobileAppDeveloper": "Mobile Application Developer",
+  "mobileAppDeveloperDesc": "4년 이상의 경력을 보유한 모바일 앱 개발자로, Flutter와 Android(Kotlin, Java) 개발에 능숙하며, 현재 iOS 네이티브 개발을 위해 Swift도 학습 중입니다.",
+  "cooperationRequest": "협업 제안하기",
+  "poweredByFlutter": "Powered By Flutter",
+  "coursesDescription": "Learn Flutter and Mobile App Development with me",
+  "experiences": "experiences",
+  "experiencesDescription": "Here is my professional experience in mobile app development",
+
+  "testimonies": "Feedbacks:)",
+
+  "testimoniesDescription": "Here are some of the feedbacks from my course participants"
+}

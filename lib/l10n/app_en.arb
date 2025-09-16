@@ -1,0 +1,23 @@
+{
+  "home": "Home",
+  "courses": "Courses",
+  "blog": "Blog",
+  "aboutMe": "About Me",
+
+  "myName": "Goosebumps3303",
+  "mobileAppDeveloper": "Mobile Application Developer",
+  "mobileAppDeveloperDesc": "Mobile application developer with over 4 years of experience, proficient in Flutter and Android(Kotlin, Java) development, while also actively learning Swift for iOS native development.",
+
+  "cooperationRequest": "Cooperation Request",
+  "poweredByFlutter": "Powered By Flutter",
+
+  "coursesDescription": "Learn Flutter and Mobile App Development with me",
+
+  "experiences" : "Experiences",
+
+  "experiencesDescription": "Here is my professional experience in mobile app development",
+
+  "testimonies": "Feedbacks:)",
+
+  "testimoniesDescription": "Here are some of the feedbacks from my course participants"
+}
